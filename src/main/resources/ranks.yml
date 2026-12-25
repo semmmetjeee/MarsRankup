@@ -1,126 +1,344 @@
-# ============================================================
-# MarsRankup - Rank Definitions
-# Theme: Orange + Silver
-# ============================================================
-# Number suffixes: 1k, 1.5m, 2b, 1t
-# Time: 30m, 1h, 2d, 1w, or combinations such as 1d12h.
-# Custom requirement operators: >=, <=, >, <, ==, !=
-
+# BoxSMP | MarsRankup ranks
+# Vault money, Minecraft playtime, NuVotifier cumulative votes.
 ranks:
   1:
-    display-name: "&#FF8A1F&lBronze I"
-    money-required: "1k"
-    playtime-required: "1h"
+    display-name: "&#55DD88&lRank 1"
+    rank-tag: ""
+    money-required: "2.5k"
+    playtime-required: "2h"
+    votes-required: 0
     permissions-required: []
-    custom-requirements:
-      - "%vault_eco_balance% >= 1k"
-      - "%levelsplus_level% >= 2"
-
+    custom-requirements: []
     item:
       slot: 20
-      material: COPPER_INGOT
+      material: SPAWNER
       amount: 1
       glow: false
-
-      # Optional: set material here (e.g. BARRIER). If omitted, item.material above is used.
       locked:
-        name: "&#FF8A1F&l??? &8• &#BFC5CCLOCKED"
-        lore:
-          - ""
-          - "&#8F98A3This rank is still locked."
-          - "&#8F98A3Unlock the previous rank first."
-          - ""
-          - "&#FF8A1F???"
-        glow: false
+        name: "&c&lRANK 1 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_1%", "&7Speeltijd: &f%marsrankup_requirement_playtime_1%", "&7Votes: &f%marsrankup_requirement_votes_1%"]
         actions: []
-
       claimed:
-        name: "&#BFC5CC&lBRONZE I &8• &#BFC5CCCLAIMED"
-        lore:
-          - ""
-          - "&#8F98A3You already unlocked this rank."
-          - ""
-          - "&#BFC5CC✔ Claimed"
-
+        name: "&a&lRANK 1 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
       in-progress:
-        name: "&#FF8A1F&lBRONZE I &8• &#BFC5CCIN PROGRESS"
-        lore:
-          - ""
-          - "&#8F98A3Balance: &#BFC5CC%marsrankup_requirement_money_1%"
-          - "&#8F98A3Playtime: &#BFC5CC%marsrankup_requirement_playtime_1%"
-          - "&#8F98A3Custom requirements: &#BFC5CC%marsrankup_requirement_custom_1%"
-          - ""
-          - "&#8F98A3Complete every requirement to continue."
-
+        name: "&#F6C85F&lRANK 1 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_1%", "&7Speeltijd: &f%marsrankup_requirement_playtime_1%", "&7Votes: &f%marsrankup_requirement_votes_1%"]
       claimable:
-        name: "&#FF8A1F&lBRONZE I &8• &#FF8A1FCLICK TO CLAIM"
-        lore:
-          - ""
-          - "&#BFC5CCAll requirements have been completed."
-          - "&#FF8A1FClick to claim this rank."
+        name: "&a&lRANK 1 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
         glow: true
-        actions:
-          - "[SOUND] UI_BUTTON_CLICK 1 1.2"
-
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
-      - "[CONSOLE] say %player% has reached Bronze I!"
-      - "[CONSOLE] lp user %player% parent add rank1"
-      - "[MESSAGE] &#FF8A1FCongratulations! &#BFC5CCYou unlocked Bronze I."
-      - "[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1"
-
+      - '[CONSOLE] cmi give %player% spawner:cow 1'
+      - '[CONSOLE] crate givekey forest %player% 1'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 1 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   2:
-    display-name: "&#BFC5CC&lSilver II"
+    display-name: "&#55DD88&lRank 2"
+    rank-tag: "[Grinder]"
     money-required: "5k"
-    playtime-required: "1d"
-    permissions-required:
-      - "marsrankup.rank2.access"
-    custom-requirements:
-      - "%levelsplus_level% >= 5"
-
+    playtime-required: "4h"
+    votes-required: 0
+    permissions-required: []
+    custom-requirements: []
+    item:
+      slot: 21
+      material: SPAWNER
+      amount: 1
+      glow: false
+      locked:
+        name: "&c&lRANK 2 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_2%", "&7Speeltijd: &f%marsrankup_requirement_playtime_2%", "&7Votes: &f%marsrankup_requirement_votes_2%"]
+        actions: []
+      claimed:
+        name: "&a&lRANK 2 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
+      in-progress:
+        name: "&#F6C85F&lRANK 2 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_2%", "&7Speeltijd: &f%marsrankup_requirement_playtime_2%", "&7Votes: &f%marsrankup_requirement_votes_2%"]
+      claimable:
+        name: "&a&lRANK 2 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
+        glow: true
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
+    rewards:
+      - '[CONSOLE] cmi give %player% spawner:pig 1'
+      - '[CONSOLE] crate givekey forest %player% 2'
+      - '[CONSOLE] lp user %player% permission set marscosmetics.tag.grinder true'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 2 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
+  3:
+    display-name: "&#55DD88&lRank 3"
+    rank-tag: ""
+    money-required: "10k"
+    playtime-required: "12h"
+    votes-required: 4
+    permissions-required: []
+    custom-requirements: []
     item:
       slot: 22
-      material: IRON_INGOT
+      material: SPAWNER
       amount: 1
       glow: false
-
-      # Optional: set material here (e.g. BARRIER). If omitted, item.material above is used.
       locked:
-        name: "&#FF8A1F&l??? &8• &#BFC5CCLOCKED"
-        lore:
-          - ""
-          - "&#8F98A3This rank is still locked."
-          - "&#8F98A3Unlock the previous rank first."
-          - ""
-          - "&#FF8A1F???"
-        glow: false
+        name: "&c&lRANK 3 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_3%", "&7Speeltijd: &f%marsrankup_requirement_playtime_3%", "&7Votes: &f%marsrankup_requirement_votes_3%"]
         actions: []
-
       claimed:
-        name: "&#BFC5CC&lSILVER II &8• &#BFC5CCCLAIMED"
-        lore:
-          - ""
-          - "&#8F98A3You already unlocked this rank."
-
+        name: "&a&lRANK 3 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
       in-progress:
-        name: "&#BFC5CC&lSILVER II &8• &#FF8A1FIN PROGRESS"
-        lore:
-          - ""
-          - "&#8F98A3Balance: &#BFC5CC%marsrankup_requirement_money_2%"
-          - "&#8F98A3Playtime: &#BFC5CC%marsrankup_requirement_playtime_2%"
-          - "&#8F98A3Permissions: &#BFC5CC%marsrankup_requirement_permissions_2%"
-          - "&#8F98A3Custom: &#BFC5CC%marsrankup_requirement_custom_2%"
-
+        name: "&#F6C85F&lRANK 3 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_3%", "&7Speeltijd: &f%marsrankup_requirement_playtime_3%", "&7Votes: &f%marsrankup_requirement_votes_3%"]
       claimable:
-        name: "&#FF8A1F&lSILVER II &8• &#FF8A1FCLICK TO CLAIM"
-        lore:
-          - ""
-          - "&#BFC5CCEverything is ready."
-          - "&#FF8A1FClick to unlock Silver II."
+        name: "&a&lRANK 3 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
         glow: true
-        actions:
-          - "[SOUND] UI_BUTTON_CLICK 1 1.2"
-
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
-      - "[CONSOLE] lp user %player% parent add rank2"
-      - "[MESSAGE] &#FF8A1FCongratulations! &#BFC5CCYou unlocked Silver II."
-      - "[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1"
+      - '[CONSOLE] cmi give %player% spawner:sheep 1'
+      - '[CONSOLE] crate givekey forest %player% 3'
+      - '[CONSOLE] lp user %player% permission set banditwarps.icon.spawner true'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 3 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
+  4:
+    display-name: "&#55DD88&lRank 4"
+    rank-tag: ""
+    money-required: "15k"
+    playtime-required: "1d"
+    votes-required: 6
+    permissions-required: []
+    custom-requirements: []
+    item:
+      slot: 23
+      material: SPAWNER
+      amount: 1
+      glow: false
+      locked:
+        name: "&c&lRANK 4 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_4%", "&7Speeltijd: &f%marsrankup_requirement_playtime_4%", "&7Votes: &f%marsrankup_requirement_votes_4%"]
+        actions: []
+      claimed:
+        name: "&a&lRANK 4 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
+      in-progress:
+        name: "&#F6C85F&lRANK 4 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_4%", "&7Speeltijd: &f%marsrankup_requirement_playtime_4%", "&7Votes: &f%marsrankup_requirement_votes_4%"]
+      claimable:
+        name: "&a&lRANK 4 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
+        glow: true
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
+    rewards:
+      - '[CONSOLE] cmi give %player% spawner:chicken 1'
+      - '[CONSOLE] crate givekey forest %player% 4'
+      - '[CONSOLE] lp user %player% permission set marscosmetics.chatcolor.gold true'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 4 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
+  5:
+    display-name: "&#55DD88&lRank 5"
+    rank-tag: ""
+    money-required: "20k"
+    playtime-required: "1d12h"
+    votes-required: 8
+    permissions-required: []
+    custom-requirements: []
+    item:
+      slot: 24
+      material: SPAWNER
+      amount: 1
+      glow: false
+      locked:
+        name: "&c&lRANK 5 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_5%", "&7Speeltijd: &f%marsrankup_requirement_playtime_5%", "&7Votes: &f%marsrankup_requirement_votes_5%"]
+        actions: []
+      claimed:
+        name: "&a&lRANK 5 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
+      in-progress:
+        name: "&#F6C85F&lRANK 5 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_5%", "&7Speeltijd: &f%marsrankup_requirement_playtime_5%", "&7Votes: &f%marsrankup_requirement_votes_5%"]
+      claimable:
+        name: "&a&lRANK 5 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
+        glow: true
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
+    rewards:
+      - '[CONSOLE] cmi give %player% spawner:zombie 1'
+      - '[CONSOLE] crate givekey forest %player% 5'
+      - '[CONSOLE] cmi give %player% elytra 1'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 5 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
+  6:
+    display-name: "&#55DD88&lRank 6"
+    rank-tag: ""
+    money-required: "30k"
+    playtime-required: "2d"
+    votes-required: 10
+    permissions-required: []
+    custom-requirements: []
+    item:
+      slot: 25
+      material: SPAWNER
+      amount: 1
+      glow: false
+      locked:
+        name: "&c&lRANK 6 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_6%", "&7Speeltijd: &f%marsrankup_requirement_playtime_6%", "&7Votes: &f%marsrankup_requirement_votes_6%"]
+        actions: []
+      claimed:
+        name: "&a&lRANK 6 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
+      in-progress:
+        name: "&#F6C85F&lRANK 6 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_6%", "&7Speeltijd: &f%marsrankup_requirement_playtime_6%", "&7Votes: &f%marsrankup_requirement_votes_6%"]
+      claimable:
+        name: "&a&lRANK 6 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
+        glow: true
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
+    rewards:
+      - '[CONSOLE] cmi give %player% spawner:skeleton 1'
+      - '[CONSOLE] crate givekey forest %player% 6'
+      - '[CONSOLE] cmi give %player% villagerspawnegg 1'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 6 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
+  7:
+    display-name: "&#55DD88&lRank 7"
+    rank-tag: ""
+    money-required: "40k"
+    playtime-required: "2d12h"
+    votes-required: 12
+    permissions-required: []
+    custom-requirements: []
+    item:
+      slot: 26
+      material: SPAWNER
+      amount: 1
+      glow: false
+      locked:
+        name: "&c&lRANK 7 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_7%", "&7Speeltijd: &f%marsrankup_requirement_playtime_7%", "&7Votes: &f%marsrankup_requirement_votes_7%"]
+        actions: []
+      claimed:
+        name: "&a&lRANK 7 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
+      in-progress:
+        name: "&#F6C85F&lRANK 7 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_7%", "&7Speeltijd: &f%marsrankup_requirement_playtime_7%", "&7Votes: &f%marsrankup_requirement_votes_7%"]
+      claimable:
+        name: "&a&lRANK 7 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
+        glow: true
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
+    rewards:
+      - '[CONSOLE] cmi give %player% spawner:iron_golem 1'
+      - '[CONSOLE] crate givekey forest %player% 7'
+      - '[CONSOLE] cmi give %player% villagerspawnegg 2'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 7 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
+  8:
+    display-name: "&#55DD88&lRank 8"
+    rank-tag: "[Ervaren]"
+    money-required: "50k"
+    playtime-required: "3d"
+    votes-required: 14
+    permissions-required: []
+    custom-requirements: []
+    item:
+      slot: 30
+      material: SPAWNER
+      amount: 1
+      glow: false
+      locked:
+        name: "&c&lRANK 8 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_8%", "&7Speeltijd: &f%marsrankup_requirement_playtime_8%", "&7Votes: &f%marsrankup_requirement_votes_8%"]
+        actions: []
+      claimed:
+        name: "&a&lRANK 8 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
+      in-progress:
+        name: "&#F6C85F&lRANK 8 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_8%", "&7Speeltijd: &f%marsrankup_requirement_playtime_8%", "&7Votes: &f%marsrankup_requirement_votes_8%"]
+      claimable:
+        name: "&a&lRANK 8 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
+        glow: true
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
+    rewards:
+      - '[CONSOLE] cmi give %player% spawner:blaze 1'
+      - '[CONSOLE] crate givekey forest %player% 8'
+      - '[CONSOLE] lp user %player% permission set marscosmetics.tag.ervaren true'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 8 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
+  9:
+    display-name: "&#55DD88&lRank 9"
+    rank-tag: ""
+    money-required: "65k"
+    playtime-required: "4d"
+    votes-required: 16
+    permissions-required: []
+    custom-requirements: []
+    item:
+      slot: 31
+      material: SPAWNER
+      amount: 1
+      glow: false
+      locked:
+        name: "&c&lRANK 9 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_9%", "&7Speeltijd: &f%marsrankup_requirement_playtime_9%", "&7Votes: &f%marsrankup_requirement_votes_9%"]
+        actions: []
+      claimed:
+        name: "&a&lRANK 9 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
+      in-progress:
+        name: "&#F6C85F&lRANK 9 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_9%", "&7Speeltijd: &f%marsrankup_requirement_playtime_9%", "&7Votes: &f%marsrankup_requirement_votes_9%"]
+      claimable:
+        name: "&a&lRANK 9 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
+        glow: true
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
+    rewards:
+      - '[CONSOLE] cmi give %player% spawner:enderman 1'
+      - '[CONSOLE] crate givekey forest %player% 10'
+      - '[CONSOLE] lp user %player% permission set marscosmetics.chatcolor.purple true'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 9 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
+  10:
+    display-name: "&#55DD88&lRank 10"
+    rank-tag: "[Legende]"
+    money-required: "100k"
+    playtime-required: "5d"
+    votes-required: 20
+    permissions-required: []
+    custom-requirements: []
+    item:
+      slot: 32
+      material: SPAWNER
+      amount: 1
+      glow: false
+      locked:
+        name: "&c&lRANK 10 &8• &cVERGRENDELD"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_10%", "&7Speeltijd: &f%marsrankup_requirement_playtime_10%", "&7Votes: &f%marsrankup_requirement_votes_10%"]
+        actions: []
+      claimed:
+        name: "&a&lRANK 10 &8• BEHAALD"
+        lore: ["", "&7Deze rank is al geclaimd."]
+      in-progress:
+        name: "&#F6C85F&lRANK 10 &8• VOORTGANG"
+        lore: ["", "&7Geld: &f%marsrankup_requirement_money_10%", "&7Speeltijd: &f%marsrankup_requirement_playtime_10%", "&7Votes: &f%marsrankup_requirement_votes_10%"]
+      claimable:
+        name: "&a&lRANK 10 &8• KLIK OM TE CLAIMEN"
+        lore: ["", "&7Alle eisen zijn behaald!", "&aKlik om te claimen."]
+        glow: true
+        actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
+    rewards:
+      - '[CONSOLE] cmi give %player% spawner:iron_golem 1'
+      - '[CONSOLE] crate givekey forest %player% 15'
+      - '[CONSOLE] crate givekey space %player% 1'
+      - '[CONSOLE] lp user %player% permission set marscosmetics.tag.legende true'
+      - '[CONSOLE] lp user %player% permission set marscosmetics.chatcolor.gold true'
+      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 10 &fbehaald!'
+      - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
