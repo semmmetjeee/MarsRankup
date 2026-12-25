@@ -11,22 +11,26 @@ ranks:
     custom-requirements: []
     item:
       slot: 20
-      material: SPAWNER
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 1 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_1%", "&7Speeltijd: &f%marsrankup_requirement_playtime_1%", "&7Votes: &f%marsrankup_requirement_votes_1%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 1"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_1%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_1%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_1%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 1 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 1"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 1 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_1%", "&7Speeltijd: &f%marsrankup_requirement_playtime_1%", "&7Votes: &f%marsrankup_requirement_votes_1%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 1"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_1%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_1%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_1%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 1 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 1"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
@@ -44,22 +48,26 @@ ranks:
     custom-requirements: []
     item:
       slot: 21
-      material: SPAWNER
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 2 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_2%", "&7Speeltijd: &f%marsrankup_requirement_playtime_2%", "&7Votes: &f%marsrankup_requirement_votes_2%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 2"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_2%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_2%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_2%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 2 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 2"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 2 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_2%", "&7Speeltijd: &f%marsrankup_requirement_playtime_2%", "&7Votes: &f%marsrankup_requirement_votes_2%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 2"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_2%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_2%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_2%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 2 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 2"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
@@ -78,22 +86,26 @@ ranks:
     custom-requirements: []
     item:
       slot: 22
-      material: SPAWNER
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 3 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_3%", "&7Speeltijd: &f%marsrankup_requirement_playtime_3%", "&7Votes: &f%marsrankup_requirement_votes_3%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 3"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_3%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_3%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_3%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 3 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 3"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 3 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_3%", "&7Speeltijd: &f%marsrankup_requirement_playtime_3%", "&7Votes: &f%marsrankup_requirement_votes_3%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 3"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_3%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_3%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_3%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 3 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 3"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
@@ -112,22 +124,26 @@ ranks:
     custom-requirements: []
     item:
       slot: 23
-      material: SPAWNER
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 4 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_4%", "&7Speeltijd: &f%marsrankup_requirement_playtime_4%", "&7Votes: &f%marsrankup_requirement_votes_4%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 4"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_4%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_4%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_4%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 4 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 4"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 4 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_4%", "&7Speeltijd: &f%marsrankup_requirement_playtime_4%", "&7Votes: &f%marsrankup_requirement_votes_4%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 4"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_4%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_4%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_4%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 4 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 4"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
@@ -146,22 +162,26 @@ ranks:
     custom-requirements: []
     item:
       slot: 24
-      material: SPAWNER
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 5 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_5%", "&7Speeltijd: &f%marsrankup_requirement_playtime_5%", "&7Votes: &f%marsrankup_requirement_votes_5%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 5"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_5%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_5%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_5%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 5 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 5"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 5 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_5%", "&7Speeltijd: &f%marsrankup_requirement_playtime_5%", "&7Votes: &f%marsrankup_requirement_votes_5%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 5"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_5%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_5%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_5%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 5 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 5"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
@@ -179,23 +199,27 @@ ranks:
     permissions-required: []
     custom-requirements: []
     item:
-      slot: 25
-      material: SPAWNER
+      slot: 29
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 6 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_6%", "&7Speeltijd: &f%marsrankup_requirement_playtime_6%", "&7Votes: &f%marsrankup_requirement_votes_6%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 6"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_6%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_6%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_6%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 6 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 6"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 6 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_6%", "&7Speeltijd: &f%marsrankup_requirement_playtime_6%", "&7Votes: &f%marsrankup_requirement_votes_6%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 6"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_6%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_6%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_6%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 6 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 6"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
@@ -213,23 +237,27 @@ ranks:
     permissions-required: []
     custom-requirements: []
     item:
-      slot: 26
-      material: SPAWNER
+      slot: 30
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 7 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_7%", "&7Speeltijd: &f%marsrankup_requirement_playtime_7%", "&7Votes: &f%marsrankup_requirement_votes_7%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 7"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_7%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_7%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_7%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 7 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 7"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 7 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_7%", "&7Speeltijd: &f%marsrankup_requirement_playtime_7%", "&7Votes: &f%marsrankup_requirement_votes_7%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 7"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_7%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_7%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_7%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 7 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 7"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
@@ -247,23 +275,27 @@ ranks:
     permissions-required: []
     custom-requirements: []
     item:
-      slot: 30
-      material: SPAWNER
+      slot: 31
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 8 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_8%", "&7Speeltijd: &f%marsrankup_requirement_playtime_8%", "&7Votes: &f%marsrankup_requirement_votes_8%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 8"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_8%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_8%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_8%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 8 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 8"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 8 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_8%", "&7Speeltijd: &f%marsrankup_requirement_playtime_8%", "&7Votes: &f%marsrankup_requirement_votes_8%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 8"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_8%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_8%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_8%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 8 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 8"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
@@ -281,23 +313,27 @@ ranks:
     permissions-required: []
     custom-requirements: []
     item:
-      slot: 31
-      material: SPAWNER
+      slot: 32
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 9 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_9%", "&7Speeltijd: &f%marsrankup_requirement_playtime_9%", "&7Votes: &f%marsrankup_requirement_votes_9%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 9"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_9%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_9%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_9%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 9 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 9"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 9 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_9%", "&7Speeltijd: &f%marsrankup_requirement_playtime_9%", "&7Votes: &f%marsrankup_requirement_votes_9%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 9"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_9%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_9%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_9%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 9 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 9"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
@@ -315,23 +351,27 @@ ranks:
     permissions-required: []
     custom-requirements: []
     item:
-      slot: 32
-      material: SPAWNER
+      slot: 33
+      material: YELLOW_CANDLE
       amount: 1
       glow: false
       locked:
-        name: "&c&lRANK 10 &8• &cVERGRENDELD"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_10%", "&7Speeltijd: &f%marsrankup_requirement_playtime_10%", "&7Votes: &f%marsrankup_requirement_votes_10%"]
+        material: RED_CANDLE
+        name: "&#E82C2C&lRANK 10"
+        lore: ["", "&#E82C2C&l| &fGeld: %marsrankup_requirement_money_10%", "&#E82C2C&l| &fSpeeltijd: %marsrankup_requirement_playtime_10%", "&#E82C2C&l| &fVotes: %marsrankup_requirement_votes_10%", "", "&#E82C2C→ Ontgrendel eerst de vorige rank"]
         actions: []
       claimed:
-        name: "&#AAFF00&lRANK 10 &8• BEHAALD"
-        lore: ["", "&7Deze rank is al geclaimd."]
+        material: LIME_CANDLE
+        name: "&#9CE82C&lRANK 10"
+        lore: ["", "&#9CE82C&l| &fDeze rank is al ontgrendeld.", "", "&#9CE82C→ Rank al behaald"]
       in-progress:
-        name: "&#F6C85F&lRANK 10 &8• VOORTGANG"
-        lore: ["", "&7Geld: &f%marsrankup_requirement_money_10%", "&7Speeltijd: &f%marsrankup_requirement_playtime_10%", "&7Votes: &f%marsrankup_requirement_votes_10%"]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 10"
+        lore: ["", "&#FFE838&l| &fGeld: %marsrankup_requirement_money_10%", "&#FFE838&l| &fSpeeltijd: %marsrankup_requirement_playtime_10%", "&#FFE838&l| &fVotes: %marsrankup_requirement_votes_10%", "", "&#FFE838→ Voldoe aan alle eisen"]
       claimable:
-        name: "&#AAFF00&lRANK 10 &8• KLIK OM TE CLAIMEN"
-        lore: ["", "&7Alle eisen zijn behaald!", "&#AAFF00Klik om te claimen."]
+        material: YELLOW_CANDLE
+        name: "&#FFE838&lRANK 10"
+        lore: ["", "&#FFE838&l| &fAlle eisen zijn behaald!", "", "&#FFE838→ Klik om te claimen!"]
         glow: true
         actions: ["[SOUND] UI_BUTTON_CLICK 1 1.2"]
     rewards:
