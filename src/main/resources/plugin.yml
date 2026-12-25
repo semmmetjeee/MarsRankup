@@ -3,11 +3,8 @@ version: '${project.version}'
 main: me.semmmetje.marsrankup.MarsRankupPlugin
 api-version: '1.21'
 author: Semmmetje
-description: Fully configurable free rankup plugin with GUI, Vault and PlaceholderAPI support.
-softdepend:
-  - PlaceholderAPI
-  - Vault
-
+description: BoxSMP progression ranks with Vault, PlaceholderAPI and NuVotifier.
+softdepend: [PlaceholderAPI, Vault, NuVotifier]
 permissions:
   marsrankup.use:
     description: Allows opening and using the rankup menu.
