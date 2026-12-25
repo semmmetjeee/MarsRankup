@@ -1,64 +1,35 @@
-# ============================================================
-# MarsRankup - Main Configuration
-# Theme: Orange + Silver
-# ============================================================
-
+# BoxSMP | MarsRankup
 command:
-  # Main command used to open the rank menu.
   name: "rankup"
-  aliases:
-    - "ranks"
-    - "rank"
+  aliases: ["ranks", "rank"]
   permission: "marsrankup.use"
-
 settings:
-  # GUI opened by /rankup.
   default-gui: "ranks"
-
-  # Rank players have before claiming their first configured rank.
   start-rank: 0
-
-  # If false, players must claim ranks in order.
   allow-skipping-ranks: false
-
-  # Remove the configured money requirement when a rank is claimed.
   withdraw-money-on-claim: true
-
-  # Close the inventory after a successful claim.
   close-gui-after-claim: false
-
-  # Refresh the current rank GUI immediately after a successful claim.
   refresh-gui-after-claim: true
-
-  # Reward entries without an action prefix are executed as console commands.
   untagged-rewards-as-console: true
-
-  # Prints additional diagnostics to console.
   debug: false
-
-# Colors used by requirement placeholders in GUI lore.
-# The placeholder shows only the requirement value, colored by whether it is met.
 requirement-status:
   met-color: "&a"
   not-met-color: "&c"
-
+votes:
+  enabled: true
 messages:
-  # Supports legacy colors, &#RRGGBB hex colors and plugin gradients.
-  prefix: "&#FF8A1F&lMarsRankup &8» &r"
-
-  no-permission: "&#C0C5CEYou do not have permission to use this."
-  player-only: "&#C0C5CEThis command can only be used by a player."
-  unknown-gui: "&#C0C5CEThe GUI &#FF8A1F%gui% &#C0C5CEdoes not exist."
-
-  max-rank: "&#C0C5CEYou have already reached the highest available rank."
-  already-claimed: "&#C0C5CERank &#FF8A1F%rank% &#C0C5CEhas already been claimed."
-  rank-claimed: "&#FF8A1FRank %rank% &#C0C5CEhas been claimed successfully!"
-  requirements-not-met: "&#C0C5CEYou have not completed every requirement for rank &#FF8A1F%rank%&#C0C5CE yet."
-  wrong-rank-order: "&#C0C5CEYou must claim the previous rank first. Your next rank is &#FF8A1F%next_rank%&#C0C5CE."
-
-  reload: "&#FF8A1FMarsRankup &#C0C5CEconfiguration has been reloaded."
-  invalid-rank: "&#C0C5CERank &#FF8A1F%rank% &#C0C5CEdoes not exist."
-  invalid-number: "&#C0C5CEPlease enter a valid rank number."
-  player-not-found: "&#C0C5CEThat player could not be found."
-  rank-set: "&#C0C5CEThe rank of &#FF8A1F%player% &#C0C5CEhas been set to &#FF8A1F%rank%&#C0C5CE."
-  rank-reset: "&#C0C5CEThe rank of &#FF8A1F%player% &#C0C5CEhas been reset to &#FF8A1F%rank%&#C0C5CE."
+  prefix: "&#55DD88&lBOXSMP &8» &r"
+  no-permission: "&cJe hebt hier geen permissie voor."
+  player-only: "&cDit commando is alleen voor spelers."
+  unknown-gui: "&cMenu bestaat niet: &f%gui%"
+  max-rank: "&aJe hebt alle ranks behaald!"
+  already-claimed: "&cDeze rank is al geclaimd."
+  rank-claimed: "&aRank %rank% succesvol geclaimd!"
+  requirements-not-met: "&cJe voldoet nog niet aan alle eisen voor rank %rank%."
+  wrong-rank-order: "&cClaim eerst de vorige rank. Volgende rank: %next_rank%."
+  reload: "&aMarsRankup configuratie herladen."
+  invalid-rank: "&cDeze rank bestaat niet."
+  invalid-number: "&cVul een geldig ranknummer in."
+  player-not-found: "&cSpeler niet gevonden."
+  rank-set: "&aRank van %player% ingesteld op %rank%."
+  rank-reset: "&aRank van %player% gereset."
