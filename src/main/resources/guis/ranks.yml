@@ -1,28 +1,32 @@
-title: "&#55DD88&lBOXSMP &8• &fRanks &8[&e%marsrankup_rank%&8]"
-size: 45
+title: "&rRanks"
+size: 54
 border:
-  material: BLACK_STAINED_GLASS_PANE
+  material: GRAY_STAINED_GLASS_PANE
   display_name: " "
-panes:
-  progression:
-    slots: ["10-16", "28-34"]
-    material: LIME_STAINED_GLASS_PANE
-    display_name: " "
+  slots: ["0-9", "17-18", "26-27", "35-36", "44-53"]
 decorations:
   info:
-    slot: 4
+    slot: 13
     material: NETHER_STAR
-    display_name: "&#55DD88&lJOUW PROGRESSIE"
-    lore: ["", "&7Huidige rank: &f%marsrankup_rank_name%", "&7Volgende rank: &f%marsrankup_next_rank_name%", "&7Rank-tag: &f%marsrankup_ranktag%", "&7Claimbaar: &f%marsrankup_can_claim_next%", "", "&8Verdien geld, speel en stem om te ranken."]
+    display_name: "&#ffd700&lSTERSMP &r&7→ &fRank Progressie"
+    lore:
+      - ""
+      - "&fOntgrendel ranks door geld te verdienen,"
+      - "&fspeeltijd op te bouwen en te stemmen."
+      - ""
+      - "&fHuidige rank: &e%marsrankup_rank_name%"
+      - "&fVolgende rank: &e%marsrankup_next_rank_name%"
+      - "&fJouw rank-tag: &e%marsrankup_ranktag%"
+      - "&fTotaal votes: &e%marsrankup_votes%"
 items:
   refresh:
-    slot: 40
+    slot: 49
     material: SUNFLOWER
-    display_name: "&#55DD88&lVERVERSEN"
-    lore: ["", "&7Ververs je rankvoortgang."]
+    display_name: "&#ffd700&lVERVERSEN"
+    lore: ["", "&7Bekijk je actuele rankvoortgang."]
     actions: ["[GUI] ranks", "[SOUND] UI_BUTTON_CLICK 1 1"]
   close:
-    slot: 44
+    slot: 50
     material: BARRIER
     display_name: "&c&lSLUITEN"
     lore: ["", "&7Sluit dit menu."]
