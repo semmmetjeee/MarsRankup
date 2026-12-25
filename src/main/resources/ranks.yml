@@ -2,7 +2,7 @@
 # Vault money, Minecraft playtime, NuVotifier cumulative votes.
 ranks:
   1:
-    display-name: "&#55DD88&lRank 1"
+    display-name: "&#ffd700&lRank 1"
     rank-tag: ""
     money-required: "2.5k"
     playtime-required: "2h"
@@ -36,10 +36,10 @@ ranks:
     rewards:
       - '[CONSOLE] cmi give %player% spawner:cow 1'
       - '[CONSOLE] crate givekey forest %player% 1'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 1 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 1 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   2:
-    display-name: "&#55DD88&lRank 2"
+    display-name: "&#ffd700&lRank 2"
     rank-tag: "[Grinder]"
     money-required: "5k"
     playtime-required: "4h"
@@ -74,10 +74,10 @@ ranks:
       - '[CONSOLE] cmi give %player% spawner:pig 1'
       - '[CONSOLE] crate givekey forest %player% 2'
       - '[CONSOLE] lp user %player% permission set marscosmetics.tag.grinder true'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 2 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 2 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   3:
-    display-name: "&#55DD88&lRank 3"
+    display-name: "&#ffd700&lRank 3"
     rank-tag: ""
     money-required: "10k"
     playtime-required: "12h"
@@ -112,10 +112,10 @@ ranks:
       - '[CONSOLE] cmi give %player% spawner:sheep 1'
       - '[CONSOLE] crate givekey forest %player% 3'
       - '[CONSOLE] lp user %player% permission set banditwarps.icon.spawner true'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 3 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 3 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   4:
-    display-name: "&#55DD88&lRank 4"
+    display-name: "&#ffd700&lRank 4"
     rank-tag: ""
     money-required: "15k"
     playtime-required: "1d"
@@ -150,10 +150,10 @@ ranks:
       - '[CONSOLE] cmi give %player% spawner:chicken 1'
       - '[CONSOLE] crate givekey forest %player% 4'
       - '[CONSOLE] lp user %player% permission set marscosmetics.chatcolor.gold true'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 4 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 4 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   5:
-    display-name: "&#55DD88&lRank 5"
+    display-name: "&#ffd700&lRank 5"
     rank-tag: ""
     money-required: "20k"
     playtime-required: "1d12h"
@@ -188,10 +188,10 @@ ranks:
       - '[CONSOLE] cmi give %player% spawner:zombie 1'
       - '[CONSOLE] crate givekey forest %player% 5'
       - '[CONSOLE] cmi give %player% elytra 1'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 5 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 5 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   6:
-    display-name: "&#55DD88&lRank 6"
+    display-name: "&#ffd700&lRank 6"
     rank-tag: ""
     money-required: "30k"
     playtime-required: "2d"
@@ -226,10 +226,10 @@ ranks:
       - '[CONSOLE] cmi give %player% spawner:skeleton 1'
       - '[CONSOLE] crate givekey forest %player% 6'
       - '[CONSOLE] cmi give %player% villagerspawnegg 1'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 6 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 6 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   7:
-    display-name: "&#55DD88&lRank 7"
+    display-name: "&#ffd700&lRank 7"
     rank-tag: ""
     money-required: "40k"
     playtime-required: "2d12h"
@@ -264,10 +264,10 @@ ranks:
       - '[CONSOLE] cmi give %player% spawner:iron_golem 1'
       - '[CONSOLE] crate givekey forest %player% 7'
       - '[CONSOLE] cmi give %player% villagerspawnegg 2'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 7 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 7 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   8:
-    display-name: "&#55DD88&lRank 8"
+    display-name: "&#ffd700&lRank 8"
     rank-tag: "[Ervaren]"
     money-required: "50k"
     playtime-required: "3d"
@@ -302,10 +302,10 @@ ranks:
       - '[CONSOLE] cmi give %player% spawner:blaze 1'
       - '[CONSOLE] crate givekey forest %player% 8'
       - '[CONSOLE] lp user %player% permission set marscosmetics.tag.ervaren true'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 8 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 8 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   9:
-    display-name: "&#55DD88&lRank 9"
+    display-name: "&#ffd700&lRank 9"
     rank-tag: ""
     money-required: "65k"
     playtime-required: "4d"
@@ -340,10 +340,10 @@ ranks:
       - '[CONSOLE] cmi give %player% spawner:enderman 1'
       - '[CONSOLE] crate givekey forest %player% 10'
       - '[CONSOLE] lp user %player% permission set marscosmetics.chatcolor.purple true'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 9 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 9 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
   10:
-    display-name: "&#55DD88&lRank 10"
+    display-name: "&#ffd700&lRank 10"
     rank-tag: "[Legende]"
     money-required: "100k"
     playtime-required: "5d"
@@ -380,5 +380,5 @@ ranks:
       - '[CONSOLE] crate givekey space %player% 1'
       - '[CONSOLE] lp user %player% permission set marscosmetics.tag.legende true'
       - '[CONSOLE] lp user %player% permission set marscosmetics.chatcolor.gold true'
-      - '[MESSAGE] &#55DD88&lBOXSMP &8» &fJe hebt &eRank 10 &fbehaald!'
+      - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 10 &fbehaald!'
       - '[SOUND] UI_TOAST_CHALLENGE_COMPLETE 1 1'
