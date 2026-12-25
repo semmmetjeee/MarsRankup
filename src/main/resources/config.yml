@@ -18,7 +18,7 @@ requirement-status:
 votes:
   enabled: true
 messages:
-  prefix: "&#55DD88&lBOXSMP &8» &r"
+  prefix: "&#ffd700&lSTERSMP &r&7→ "
   no-permission: "&cJe hebt hier geen permissie voor."
   player-only: "&cDit commando is alleen voor spelers."
   unknown-gui: "&cMenu bestaat niet: &f%gui%"
