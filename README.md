@@ -1,42 +1,38 @@
 # MarsRankup
 
-MarsRankup is a configurable Paper rankup plugin with YAML GUIs, Vault economy support, PlaceholderAPI requirements, playtime and permission requirements, state-based rank items and custom rewards.
+Configurable Paper rankup plugin with Vault economy, Minecraft playtime, PlaceholderAPI, YAML GUIs and NuVotifier vote tracking.
+
+## BoxSMP defaults
+
+The default resources are configured for BoxSMP with 10 sequential ranks. Money is checked through Vault, playtime through the player's Minecraft playtime statistic, and cumulative votes are recorded from NuVotifier's Bukkit vote event. Rank requirements are defined in `src/main/resources/ranks.yml`.
+
+Each rank supports `rank-tag` and `votes-required`. PlaceholderAPI placeholders include:
+
+- `%marsrankup_ranktag%` — tag configured on the player's current rank (empty when not configured).
+- `%marsrankup_votes%` — player's cumulative votes.
+- `%marsrankup_requirement_votes_<rank>%` — current/required vote progress with requirement status color.
+- Existing rank, next-rank, claim and money/playtime requirement placeholders remain available.
+
+NuVotifier is a soft dependency at runtime and a provided API dependency at build time. Install NuVotifier on the Paper server and ensure it receives the vote packets from your voting sites. Each delivered vote increments that Minecraft username's stored total in `playerdata.yml`.
 
 ## Requirements
 
 - Paper 1.21.x
 - Java 21
-- PlaceholderAPI (optional; required for placeholder-based requirements)
-- Vault + an economy provider (optional; required for `money-required`)
-- A valid Mars Development license for the `mars-rankup` product
+- PlaceholderAPI (for placeholders)
+- Vault + economy provider (for money requirements)
+- NuVotifier (for vote requirements)
+- Valid Mars Development license for product `mars-rankup`
 
-## Licensing
+## License setup
 
-On the first start MarsRankup creates only:
-
-```text
-plugins/MarsRankup/license.yml
-```
-
-Paste your license key into:
+Do not commit a real license key. On first startup, MarsRankup creates `plugins/MarsRankup/license.yml`. Put your key in that server-local file:
 
 ```yaml
-license-key: "MARS-..."
+license-key: "PASTE-YOUR-KEY-HERE"
 ```
 
-and restart the server. Normal configuration files are only created after successful license validation.
-
-The plugin validates against:
-
-```text
-https://mars-license-api.vanderlandsem8.workers.dev/api/license/validate
-```
-
-and re-checks the license every five minutes while running. A revoked, renewed, blocked, mismatched or globally disabled license disables MarsRankup on its next check. After three consecutive network verification failures the plugin also disables as a safety measure.
-
-Standard licenses are intended for two active server instances by default; the actual limit is controlled by the Mars Development license platform and can be changed by an administrator.
-
-> No distributed Java JAR can be literally impossible to patch. The authoritative license, instance and revocation state is kept server-side.
+An example file is included as `src/main/resources/license.yml.example`.
 
 ## Build
 
@@ -44,13 +40,7 @@ Standard licenses are intended for two active server instances by default; the a
 mvn -B -ntp clean package
 ```
 
-or:
-
-```bash
-./build.sh
-```
-
-The jar is created as `target/MarsRankup-<version>.jar`.
+The jar is created at `target/MarsRankup-1.2.0.jar`.
 
 ## Commands
 
@@ -66,66 +56,6 @@ The jar is created as `target/MarsRankup-<version>.jar`.
 
 Admin permission: `marsrankup.admin`.
 
-## Configuration
+## Rewards and customization
 
-The bundled defaults are fully English and use an orange + silver theme. Main behavior is configured in `config.yml`; rank definitions live in `ranks.yml`; GUI files live under `guis/`.
-
-Players start at rank `0` by default. Rank `0` does not need to exist in `ranks.yml`.
-
-Supported money suffixes: `k`, `m`, `b`, `t`.
-
-Supported playtime suffixes: `s`, `m`, `h`, `d`, `w`; combinations such as `1d12h` work.
-
-Custom requirements support `>=`, `<=`, `>`, `<`, `==`, `!=` after PlaceholderAPI resolution:
-
-```yaml
-custom-requirements:
-  - "%vault_eco_balance% >= 1k"
-  - "%levelsplus_level% >= 2"
-  - "%some_boolean_placeholder% == true"
-```
-
-## GUIs
-
-Every `.yml` file under `plugins/MarsRankup/guis/` becomes a GUI.
-
-Supported sections include `title`, `size`, `border`, `panes`, `decorations` and `items`. Both `slot` and `slots` are supported, including ranges such as `"0-8"`.
-
-## Actions / rewards
-
-Supported prefixes:
-
-```text
-[CONSOLE]
-[PLAYER]
-[COMMAND]
-[CMD]
-[MESSAGE]
-[BROADCAST]
-[SOUND]
-[CLOSE]
-[GUI]
-[MENU]
-[OPEN_MENU]
-```
-
-Untagged reward strings are console commands by default.
-
-## PlaceholderAPI
-
-```text
-%marsrankup_rank%
-%marsrankup_rank_name%
-%marsrankup_next_rank%
-%marsrankup_next_rank_name%
-%marsrankup_can_claim_next%
-%marsrankup_can_claim_1%
-%marsrankup_requirement_money_1%
-%marsrankup_requirement_playtime_1%
-%marsrankup_requirement_permissions_1%
-%marsrankup_requirement_custom_1%
-```
-
-## Colors
-
-MarsRankup supports legacy `&` colors, `&#RRGGBB` hex colors and `<#RRGGBB:#RRGGBB>Gradient` syntax.
+Reward commands are configured per rank in `ranks.yml`. Rank cosmetics are granted with LuckPerms permission commands in the default BoxSMP setup. Adjust those permission nodes if your cosmetics plugin uses different nodes. The rank menu is `guis/ranks.yml`.
