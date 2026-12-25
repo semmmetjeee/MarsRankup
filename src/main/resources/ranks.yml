@@ -377,7 +377,7 @@ ranks:
     rewards:
       - '[CONSOLE] cmi give %player% spawner:iron_golem 1'
       - '[CONSOLE] crate givekey forest %player% 15'
-      - '[CONSOLE] crate givekey space %player% 1'
+      - '[CONSOLE] crate givekey ruimte %player% 1'
       - '[CONSOLE] lp user %player% permission set marscosmetics.tag.legende true'
       - '[CONSOLE] lp user %player% permission set marscosmetics.chatcolor.gold true'
       - '[MESSAGE] &#ffd700&lSTERSMP &r&7→ &fJe hebt &eRank 10 &fbehaald!'
